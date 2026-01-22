@@ -1,0 +1,25 @@
+{
+  "name": "namastereact2026",
+  "version": "1.0.0",
+  "description": "This is React Full App By Siva",
+  "scripts": {
+    "test": "jest",
+     "start":"parcel index.html",
+     "build":"parcel build index.html"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "Siva S",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "browserlist": [
+    "last 2  versions"
+  ]
+}
